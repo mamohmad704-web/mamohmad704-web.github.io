@@ -151,9 +151,15 @@
     transition:transform .25s ease, box-shadow .25s ease;
   }
   .shot img{width:100%;height:100%;object-fit:contain;object-position:top center}
+  .shot a{display:block;width:100%;height:100%;cursor:zoom-in}
   .shot:hover{transform:translateY(-3px);box-shadow:0 1px 2px rgba(12,94,67,.06), 0 22px 40px -18px rgba(12,94,67,.3)}
   .app-portrait .shot{aspect-ratio:47 / 100}
   .app-landscape .shot{aspect-ratio:16 / 10}
+  .shot.window{display:flex;flex-direction:column}
+  .shot.window a{flex:1;min-height:0}
+  .chrome{display:flex;align-items:center;gap:6px;height:26px;padding:0 12px;background:#EAF0EB;border-bottom:1px solid var(--line);flex:0 0 auto}
+  .chrome i{width:8px;height:8px;border-radius:50%;background:#CBD8D0;display:block}
+  .chrome i:first-child{background:#B7C9BF}
 
   @media (max-width:760px){
     .gallery{
@@ -169,7 +175,7 @@
     .gallery::-webkit-scrollbar{display:none}
     .shot{flex:0 0 66%;scroll-snap-align:center}
     .app-portrait .shot{aspect-ratio:47 / 100}
-    .app-landscape .shot{aspect-ratio:16 / 10}
+    .app-landscape .shot{flex:0 0 84%;aspect-ratio:16 / 10}
   }
 
   /* CTA */
@@ -249,9 +255,9 @@
     </div>
     <p class="app-desc">نظام إدارة سنتر دروس بالعربي: الطلبة والمجموعات والمدفوعات والحضور في شاشة واحدة، بدل الدفتر والورق.</p>
     <ul class="gallery">
-      <li class="shot"><img src="assets/sagilni-1.webp" alt="سجلني: شاشة اليوم وفيها مواعيد مجموعات النهارده" loading="lazy" width="560" height="1192"></li>
-      <li class="shot"><img src="assets/sagilni-2.webp" alt="سجلني: شاشة حضور الطلبة" loading="lazy" width="560" height="1192"></li>
-      <li class="shot"><img src="assets/sagilni-3.webp" alt="سجلني: شاشة فلوس الشهر والمدفوعات" loading="lazy" width="560" height="1192"></li>
+      <li class="shot"><a href="assets/sagilni-1.webp" target="_blank" rel="noopener" title="افتح الصورة بحجمها الكامل"><img src="assets/sagilni-1.webp" alt="سجلني: شاشة اليوم وفيها مواعيد مجموعات النهارده" loading="lazy" width="560" height="1192"></a></li>
+      <li class="shot"><a href="assets/sagilni-2.webp" target="_blank" rel="noopener" title="افتح الصورة بحجمها الكامل"><img src="assets/sagilni-2.webp" alt="سجلني: شاشة حضور الطلبة" loading="lazy" width="560" height="1192"></a></li>
+      <li class="shot"><a href="assets/sagilni-3.webp" target="_blank" rel="noopener" title="افتح الصورة بحجمها الكامل"><img src="assets/sagilni-3.webp" alt="سجلني: شاشة فلوس الشهر والمدفوعات" loading="lazy" width="560" height="1192"></a></li>
     </ul>
     <div class="cta">
       <a class="btn" href="https://coodify.dev/go/prod-DPN7EE9U-B5R8" target="_blank" rel="noopener">
@@ -274,9 +280,9 @@
     </div>
     <p class="app-desc">نظام مواعيد عيادة بالعربي: حجز وكشف ومتابعة المرضى، مع رسالة واتساب للتذكير قبل الموعد.</p>
     <ul class="gallery">
-      <li class="shot"><img src="assets/ahgez-1.webp" alt="احجز: شاشة مواعيد اليوم" loading="lazy" width="1000" height="510"></li>
-      <li class="shot"><img src="assets/ahgez-2.webp" alt="احجز: شاشة قايمة المرضى" loading="lazy" width="1000" height="536"></li>
-      <li class="shot"><img src="assets/ahgez-3.webp" alt="احجز: شاشة الأسبوع" loading="lazy" width="1000" height="523"></li>
+      <li class="shot window"><span class="chrome" aria-hidden="true"><i></i><i></i><i></i></span><a href="assets/ahgez-1.webp" target="_blank" rel="noopener" title="افتح الصورة بحجمها الكامل"><img src="assets/ahgez-1.webp" alt="احجز: شاشة مواعيد اليوم" loading="lazy" width="1000" height="510"></a></li>
+      <li class="shot window"><span class="chrome" aria-hidden="true"><i></i><i></i><i></i></span><a href="assets/ahgez-2.webp" target="_blank" rel="noopener" title="افتح الصورة بحجمها الكامل"><img src="assets/ahgez-2.webp" alt="احجز: شاشة قايمة المرضى" loading="lazy" width="1000" height="536"></a></li>
+      <li class="shot window"><span class="chrome" aria-hidden="true"><i></i><i></i><i></i></span><a href="assets/ahgez-3.webp" target="_blank" rel="noopener" title="افتح الصورة بحجمها الكامل"><img src="assets/ahgez-3.webp" alt="احجز: شاشة الأسبوع" loading="lazy" width="1000" height="523"></a></li>
     </ul>
     <div class="cta">
       <a class="btn" href="https://coodify.dev/go/prod-TQ37WMC2-C6QC" target="_blank" rel="noopener">
@@ -299,9 +305,9 @@
     </div>
     <p class="app-desc">تطبيق حجز ملاعب كورة وبادل: قايمة ملاعب، جدول الأسبوع كامل، حجز بعربون وكود تأكيد.</p>
     <ul class="gallery">
-      <li class="shot"><img src="assets/malab-1.webp" alt="ملعبك: شاشة الملاعب المتاحة" loading="lazy" width="560" height="1214"></li>
-      <li class="shot"><img src="assets/malab-2.webp" alt="ملعبك: صفحة الملعب ومواعيد الأسبوع" loading="lazy" width="560" height="1214"></li>
-      <li class="shot"><img src="assets/malab-3.webp" alt="ملعبك: تأكيد الحجز والعربون" loading="lazy" width="560" height="1214"></li>
+      <li class="shot"><a href="assets/malab-1.webp" target="_blank" rel="noopener" title="افتح الصورة بحجمها الكامل"><img src="assets/malab-1.webp" alt="ملعبك: شاشة الملاعب المتاحة" loading="lazy" width="560" height="1214"></a></li>
+      <li class="shot"><a href="assets/malab-2.webp" target="_blank" rel="noopener" title="افتح الصورة بحجمها الكامل"><img src="assets/malab-2.webp" alt="ملعبك: صفحة الملعب ومواعيد الأسبوع" loading="lazy" width="560" height="1214"></a></li>
+      <li class="shot"><a href="assets/malab-3.webp" target="_blank" rel="noopener" title="افتح الصورة بحجمها الكامل"><img src="assets/malab-3.webp" alt="ملعبك: تأكيد الحجز والعربون" loading="lazy" width="560" height="1214"></a></li>
     </ul>
     <div class="cta">
       <a class="btn" href="https://coodify.dev/go/prod-UUKS7KUU-PL9K" target="_blank" rel="noopener">
